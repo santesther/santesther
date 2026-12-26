@@ -1,0 +1,84 @@
+<svg width="780" height="365" viewBox="0 0 780 365" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 14px;
+      }
+      .title { fill: #8b949e; font-size: 13px; }
+      .user { fill: #3fb950; font-weight: 600; }
+      .path { fill: #58a6ff; font-weight: 600; }
+      .symbol { fill: #c9d1d9; }
+      .cmd { fill: #f0f6fc; }
+      .lang { fill: #79c0ff; }
+      .fw { fill: #d2a8ff; }
+      .front { fill: #ffa657; }
+      .cloud { fill: #56d364; }
+      .db { fill: #ff7b72; }
+    </style>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="779" height="364" rx="10" fill="#0d1117" stroke="#30363d" />
+
+  
+  <path d="M1 10.5C1 5.25329 5.25329 1 10.5 1H769.5C774.747 1 779 5.25329 779 10.5V37H1V10.5Z" fill="#161b22" />
+  <line x1="1" y1="37" x2="779" y2="37" stroke="#30363d" />
+
+  
+  <circle cx="22" cy="19" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="19" r="6" fill="#27c93f" />
+  <text x="390" y="23" text-anchor="middle" class="mono title">esther@linux: ~</text>
+
+  
+  <text x="24" y="72" class="mono">
+    <tspan class="user">esther@linux</tspan><tspan class="symbol">:</tspan><tspan class="path">~</tspan><tspan class="symbol">$ </tspan><tspan class="cmd">cd tecnologias &amp;&amp; ls</tspan>
+  </text>
+
+  
+  <text x="24" y="102" class="mono lang">Java(17+)</text>
+  <text x="210" y="102" class="mono lang">TypeScript</text>
+  <text x="396" y="102" class="mono lang">JavaScript</text>
+  <text x="582" y="102" class="mono lang">Python</text>
+
+  <text x="24" y="126" class="mono lang">Ruby</text>
+  <text x="210" y="126" class="mono lang">SQL</text>
+  <text x="396" y="126" class="mono fw">Spring-Boot</text>
+  <text x="582" y="126" class="mono fw">Node.js</text>
+
+  <text x="24" y="150" class="mono fw">Ruby-on-Rails</text>
+  <text x="210" y="150" class="mono fw">Flask</text>
+  <text x="396" y="150" class="mono fw">Prisma-ORM</text>
+  <text x="582" y="150" class="mono front">React</text>
+
+  <text x="24" y="174" class="mono front">Next.js</text>
+  <text x="210" y="174" class="mono front">Tailwind-CSS</text>
+  <text x="396" y="174" class="mono front">HTML5/CSS3</text>
+
+  
+  <text x="24" y="216" class="mono">
+    <tspan class="user">esther@linux</tspan><tspan class="symbol">:</tspan><tspan class="path">~/tecnologias</tspan><tspan class="symbol">$ </tspan><tspan class="cmd">cd ../ferramentas &amp;&amp; ls</tspan>
+  </text>
+
+  
+  <text x="24" y="246" class="mono cloud">Docker</text>
+  <text x="210" y="246" class="mono cloud">Kubernetes(K3s)</text>
+  <text x="396" y="246" class="mono cloud">GitHub-Actions</text>
+  <text x="582" y="246" class="mono cloud">Magalu-Cloud</text>
+
+  <text x="24" y="270" class="mono cloud">AWS</text>
+  <text x="210" y="270" class="mono cloud">Cloudflare-R2</text>
+  <text x="396" y="270" class="mono db">PostgreSQL</text>
+  <text x="582" y="270" class="mono db">Oracle-SQL</text>
+
+  <text x="24" y="294" class="mono db">BigQuery</text>
+  <text x="210" y="294" class="mono db">MySQL</text>
+  <text x="396" y="294" class="mono db">Power-BI</text>
+
+  
+  <text x="24" y="334" class="mono">
+    <tspan class="user">esther@linux</tspan><tspan class="symbol">:</tspan><tspan class="path">~/ferramentas</tspan><tspan class="symbol">$ </tspan>
+  </text>
+  <rect x="274" y="320" width="9" height="17" fill="#c9d1d9" opacity="0.85" />
+</svg>
