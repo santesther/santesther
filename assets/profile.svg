@@ -1,0 +1,74 @@
+<svg width="780" height="304" viewBox="0 0 780 304" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 13.5px;
+      }
+      .title { fill: #8b949e; font-size: 13px; }
+      .name { fill: #f0f6fc; font-size: 22px; font-weight: 700; }
+      .handle { fill: #8b949e; font-size: 18px; font-weight: 400; }
+      .subtitle { fill: #3fb950; font-size: 12px; font-weight: 600; }
+      .key { fill: #79c0ff; font-weight: 600; }
+      .val { fill: #c9d1d9; }
+      .avatar-label { fill: #58a6ff; font-size: 12.5px; font-weight: 600; }
+    </style>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="779" height="303" rx="10" fill="#0d1117" stroke="#30363d" />
+
+  
+  <path d="M1 10.5C1 5.25329 5.25329 1 10.5 1H769.5C774.747 1 779 5.25329 779 10.5V37H1V10.5Z" fill="#161b22" />
+  <line x1="1" y1="37" x2="779" y2="37" stroke="#30363d" />
+
+  
+  <circle cx="22" cy="19" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="19" r="6" fill="#27c93f" />
+  <text x="84" y="23" class="mono title">esther@linux: ~/profile</text>
+
+  
+  <path transform="translate(742, 9) scale(0.85)" fill="#c9d1d9" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+
+  
+  <circle cx="132" cy="170" r="88" fill="url(#glow)" />
+  <circle cx="132" cy="170" r="78" fill="#161b22" stroke="url(#ringGrad)" stroke-width="2" />
+  <circle cx="132" cy="170" r="68" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4" />
+  <path d="M132 132L141.5 156L167 158.5L147.5 175.5L153 200.5L132 187.5L111 200.5L116.5 175.5L97 158.5L122.5 156L132 132Z" fill="none" stroke="url(#ringGrad)" stroke-width="3" stroke-linejoin="round" />
+  <text x="132" y="232" text-anchor="middle" class="mono avatar-label">@santesther</text>
+
+  
+  <text x="244" y="88" class="mono">
+    <tspan class="name">Esther Sant'Ana Gomes</tspan>
+  </text>
+  <text x="244" y="114" class="mono subtitle">Software Developer | Backend &amp; FullStack | Cloud &amp; Data Enthusiast</text>
+
+  
+  <line x1="244" y1="128" x2="752" y2="128" stroke="#30363d" />
+
+  
+  <text x="244" y="156" class="mono">
+    <tspan class="key">OS:</tspan><tspan class="val"> Linux / Windows</tspan>
+  </text>
+  <text x="244" y="180" class="mono">
+    <tspan class="key">Host:</tspan><tspan class="val"> Instituto Federal Fluminense (IFF)</tspan>
+  </text>
+  <text x="244" y="204" class="mono">
+    <tspan class="key">Course:</tspan><tspan class="val"> Sistemas de Informação (BSI)</tspan>
+  </text>
+  <text x="244" y="228" class="mono">
+    <tspan class="key">Stack:</tspan><tspan class="val"> Java, TypeScript, Spring Boot, Node.js, Cloud</tspan>
+  </text>
+  <text x="244" y="252" class="mono">
+    <tspan class="key">Status:</tspan><tspan class="val"> Open to Collaboration &amp; Innovation ⚡</tspan>
+  </text>
+</svg>
