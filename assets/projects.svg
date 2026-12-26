@@ -1,0 +1,61 @@
+<svg width="780" height="370" viewBox="0 0 780 370" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 14px;
+      }
+      .title { fill: #8b949e; font-size: 13px; }
+      .user { fill: #3fb950; font-weight: 600; }
+      .path { fill: #58a6ff; font-weight: 600; }
+      .symbol { fill: #c9d1d9; }
+      .cmd { fill: #f0f6fc; }
+      .project-volt { fill: #ffa657; font-weight: 600; }
+      .project-cloud { fill: #79c0ff; font-weight: 600; }
+      .desc { fill: #c9d1d9; font-size: 13.5px; }
+      .tag-purple { fill: #d2a8ff; font-size: 12.5px; }
+      .tag-green { fill: #56d364; font-size: 12.5px; }
+      .muted { fill: #8b949e; font-size: 12.5px; }
+    </style>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="779" height="369" rx="10" fill="#0d1117" stroke="#30363d" />
+
+  
+  <path d="M1 10.5C1 5.25329 5.25329 1 10.5 1H769.5C774.747 1 779 5.25329 779 10.5V37H1V10.5Z" fill="#161b22" />
+  <line x1="1" y1="37" x2="779" y2="37" stroke="#30363d" />
+
+  
+  <circle cx="22" cy="19" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="19" r="6" fill="#27c93f" />
+  <text x="390" y="23" text-anchor="middle" class="mono title">esther@linux: ~/projetos</text>
+
+  
+  <text x="24" y="72" class="mono">
+    <tspan class="user">esther@linux</tspan><tspan class="symbol">:</tspan><tspan class="path">~</tspan><tspan class="symbol">$ </tspan><tspan class="cmd">cd projetos &amp;&amp; cat destaques.md</tspan>
+  </text>
+
+  
+  <rect x="24" y="96" width="732" height="96" rx="6" fill="#161b22" stroke="#30363d" />
+  <text x="42" y="122" class="mono project-volt">▸ Volt</text>
+  <text x="738" y="122" text-anchor="end" class="mono muted">github.com/santesther/Volt</text>
+  <text x="42" y="148" class="mono desc">Aplicação desenvolvida focando em arquitetura robusta, segurança,</text>
+  <text x="42" y="170" class="mono desc">boas práticas de backend e integração de serviços.</text>
+  <text x="738" y="170" text-anchor="end" class="mono tag-purple">[backend] [arquitetura]</text>
+
+  
+  <rect x="24" y="208" width="732" height="96" rx="6" fill="#161b22" stroke="#30363d" />
+  <text x="42" y="234" class="mono project-cloud">▸ MoveTech Cloud Project</text>
+  <text x="738" y="234" text-anchor="end" class="mono muted">.../projeto-final-move-tech-cloud</text>
+  <text x="42" y="260" class="mono desc">Aplicação distribuída em nuvem na Magalu Cloud com Kubernetes (K3s),</text>
+  <text x="42" y="282" class="mono desc">pipeline CI/CD no GitHub Actions e Prometheus + Grafana.</text>
+  <text x="738" y="282" text-anchor="end" class="mono tag-green">[cloud] [k3s] [ci/cd]</text>
+
+  
+  <text x="24" y="340" class="mono">
+    <tspan class="user">esther@linux</tspan><tspan class="symbol">:</tspan><tspan class="path">~/projetos</tspan><tspan class="symbol">$ </tspan>
+  </text>
+  <rect x="249" y="326" width="9" height="17" fill="#c9d1d9" opacity="0.85" />
+</svg>
