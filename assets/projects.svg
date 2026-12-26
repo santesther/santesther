@@ -1,4 +1,4 @@
-<svg width="780" height="370" viewBox="0 0 780 370" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="780" height="594" viewBox="0 0 780 594" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       .mono {
@@ -12,15 +12,19 @@
       .cmd { fill: #f0f6fc; }
       .project-volt { fill: #ffa657; font-weight: 600; }
       .project-cloud { fill: #79c0ff; font-weight: 600; }
+      .project-setz { fill: #3fb950; font-weight: 600; }
+      .project-semantic { fill: #d2a8ff; font-weight: 600; }
       .desc { fill: #c9d1d9; font-size: 13.5px; }
       .tag-purple { fill: #d2a8ff; font-size: 12.5px; }
       .tag-green { fill: #56d364; font-size: 12.5px; }
+      .tag-orange { fill: #ffa657; font-size: 12.5px; }
+      .tag-blue { fill: #79c0ff; font-size: 12.5px; }
       .muted { fill: #8b949e; font-size: 12.5px; }
     </style>
   </defs>
 
   
-  <rect x="0.5" y="0.5" width="779" height="369" rx="10" fill="#0d1117" stroke="#30363d" />
+  <rect x="0.5" y="0.5" width="779" height="593" rx="10" fill="#0d1117" stroke="#30363d" />
 
   
   <path d="M1 10.5C1 5.25329 5.25329 1 10.5 1H769.5C774.747 1 779 5.25329 779 10.5V37H1V10.5Z" fill="#161b22" />
@@ -54,8 +58,24 @@
   <text x="738" y="282" text-anchor="end" class="mono tag-green">[cloud] [k3s] [ci/cd]</text>
 
   
-  <text x="24" y="340" class="mono">
+  <rect x="24" y="320" width="732" height="96" rx="6" fill="#161b22" stroke="#30363d" />
+  <text x="42" y="346" class="mono project-setz">▸ Setz</text>
+  <text x="738" y="346" text-anchor="end" class="mono muted">github.com/santesther/Setz</text>
+  <text x="42" y="372" class="mono desc">App full-stack para organizar partidas, formar duplas, registrar</text>
+  <text x="42" y="394" class="mono desc">placares e exibir rankings em tempo real entre amigos.</text>
+  <text x="738" y="394" text-anchor="end" class="mono tag-orange">[java] [spring] [react]</text>
+
+  
+  <rect x="24" y="432" width="732" height="96" rx="6" fill="#161b22" stroke="#30363d" />
+  <text x="42" y="458" class="mono project-semantic">▸ Semantic-Crawler</text>
+  <text x="738" y="458" text-anchor="end" class="mono muted">github.com/santesther/Semantic-Crawler</text>
+  <text x="42" y="484" class="mono desc">Agente em Java (Apache Jena) que navega pela Web de Dados (Linked Data),</text>
+  <text x="42" y="506" class="mono desc">seguindo links RDF para coletar dados sobre recursos.</text>
+  <text x="738" y="506" text-anchor="end" class="mono tag-blue">[java] [rdf] [jena]</text>
+
+  
+  <text x="24" y="564" class="mono">
     <tspan class="user">esther@linux</tspan><tspan class="symbol">:</tspan><tspan class="path">~/projetos</tspan><tspan class="symbol">$ </tspan>
   </text>
-  <rect x="249" y="326" width="9" height="17" fill="#c9d1d9" opacity="0.85" />
+  <rect x="249" y="550" width="9" height="17" fill="#c9d1d9" opacity="0.85" />
 </svg>
